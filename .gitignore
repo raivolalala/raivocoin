@@ -4,6 +4,7 @@
 # Wallets and private keys
 wallets/
 *.json
+!metadata.json
 
 # Python temporary files
 __pycache__/

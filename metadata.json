@@ -1,0 +1,15 @@
+{
+  "name": "Raivokoin",
+  "symbol": "RAIVOKOIN",
+  "description": "An experimental fungible token created on Solana Devnet for learning and testing.",
+  "image": "https://raw.githubusercontent.com/raivolalala/raivocoin/main/logo.png",
+  "external_url": "https://github.com/raivolalala/raivocoin",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/raivolalala/raivocoin/main/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
